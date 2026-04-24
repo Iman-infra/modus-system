@@ -35,7 +35,7 @@ export default function ConciergeSidebar() {
       {/* Trigger Button (Concierge FAB) */}
       <button
         onClick={() => setIsOpen(true)}
-        className="fixed bottom-10 right-10 flex items-center gap-4 px-6 py-4 rounded-full glass border border-primary/20 shadow-2xl hover:border-primary/60 transition-all z-50 group overflow-hidden"
+        className="fixed bottom-10 right-10 hidden md:flex items-center gap-4 px-6 py-4 rounded-full glass border border-primary/20 shadow-2xl hover:border-primary/60 transition-all z-50 group overflow-hidden"
       >
         <div className="absolute inset-0 gold-gradient opacity-0 group-hover:opacity-10 transition-opacity" />
         <span className="text-[10px] uppercase tracking-[0.4em] font-bold text-primary group-hover:text-white transition-colors">Concierge</span>

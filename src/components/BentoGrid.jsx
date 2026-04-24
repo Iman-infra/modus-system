@@ -4,11 +4,11 @@ import { motion, useScroll, useTransform, useSpring } from 'framer-motion';
 import { useRef } from 'react';
 
 const items = [
-  { id: 1, title: "The Craft", size: "col-span-2 row-span-2", url: "https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&q=80&w=800" },
-  { id: 2, title: "Precision", size: "col-span-1 row-span-1", url: "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&q=80&w=600" },
-  { id: 3, title: "Heritage", size: "col-span-1 row-span-2", url: "https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&q=80&w=600" },
-  { id: 4, title: "Ritual", size: "col-span-1 row-span-1", url: "https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&q=80&w=600" },
-  { id: 5, title: "Modern", size: "col-span-2 row-span-1", url: "https://images.unsplash.com/photo-1593702295094-ada22550529e?auto=format&fit=crop&q=80&w=800" },
+  { id: 1, title: "The Craft", size: "col-span-1 md:col-span-2 md:row-span-2 aspect-square md:aspect-auto", url: "https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&q=80&w=800" },
+  { id: 2, title: "Precision", size: "col-span-1 md:col-span-1 md:row-span-1 aspect-square md:aspect-auto", url: "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&q=80&w=600" },
+  { id: 3, title: "Heritage", size: "col-span-1 md:col-span-1 md:row-span-2 aspect-square md:aspect-auto", url: "https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&q=80&w=600" },
+  { id: 4, title: "Ritual", size: "col-span-1 md:col-span-1 md:row-span-1 aspect-square md:aspect-auto", url: "https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&q=80&w=600" },
+  { id: 5, title: "Modern", size: "col-span-1 md:col-span-2 md:row-span-1 aspect-square md:aspect-auto", url: "https://images.unsplash.com/photo-1593702295094-ada22550529e?auto=format&fit=crop&q=80&w=800" },
 ];
 
 export default function BentoGrid() {
@@ -30,7 +30,7 @@ export default function BentoGrid() {
     <div ref={containerRef} className="perspective-2000 py-20">
       <motion.div 
         style={{ rotateX, skewY }}
-        className="grid grid-cols-4 grid-rows-3 gap-8 w-full min-h-[120vh] p-8"
+        className="grid grid-cols-1 md:grid-cols-4 md:grid-rows-3 gap-8 w-full min-h-[120vh] p-4 md:p-8"
       >
         {items.map((item, i) => (
           <motion.div

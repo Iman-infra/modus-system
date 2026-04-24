@@ -43,7 +43,7 @@ export default function Home() {
 
   return (
     <ReactLenis root options={{ lerp: 0.1, duration: 1.5, smoothWheel: true }}>
-      <main ref={containerRef} className="relative bg-[#050505] selection:bg-primary/30 selection:text-white">
+      <main ref={containerRef} className="relative bg-[#050505] selection:bg-primary/30 selection:text-white overflow-x-hidden">
         <div className="film-grain" />
         
         {/* FIXED 3D SCISSORS BACKBONE */}
@@ -77,9 +77,9 @@ export default function Home() {
         </section>
 
         {/* SECTION 2: FLOATING MOTION COLLAGE (UPGRADED) */}
-        <section className="zero-gap flex items-center justify-center relative z-10 px-24 overflow-hidden">
-           <div className="grid grid-cols-12 w-full max-w-7xl gap-20 items-center">
-              <div className="col-span-6 relative h-[80vh]">
+        <section className="zero-gap flex items-center justify-center relative z-10 px-6 md:px-24 overflow-hidden">
+           <div className="grid grid-cols-1 md:grid-cols-12 w-full max-w-7xl gap-12 md:gap-20 items-center">
+              <div className="col-span-1 md:col-span-6 relative h-[60vh] md:h-[80vh]">
                  <motion.div 
                    style={{ y: collageY1, rotate: collageRotate }}
                    className="absolute top-0 left-0 w-[80%] aspect-[3/4] glass-bento-card overflow-hidden shadow-2xl z-20"
@@ -95,9 +95,9 @@ export default function Home() {
                  </motion.div>
               </div>
               
-              <div className="col-span-6 space-y-16 mix-blend-difference">
+              <div className="col-span-1 md:col-span-6 space-y-8 md:space-y-16 mix-blend-difference text-center md:text-left mt-12 md:mt-0">
                  <div className="space-y-4">
-                   <h2 className="text-9xl font-serif uppercase tracking-tighter leading-[0.8]">
+                   <h2 className="text-6xl md:text-9xl font-serif uppercase tracking-tighter leading-[0.8]">
                      <span className="block italic font-thin text-white">Forging</span>
                      <span className="block text-primary font-black">Superior</span>
                      <span className="block text-white">Identity</span>
