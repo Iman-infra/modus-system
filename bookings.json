@@ -1,0 +1,50 @@
+[
+  {
+    "clientName": "iman",
+    "service": "The Royal Shave",
+    "date": "2026-04-23",
+    "time": "14:00",
+    "phone": "9085755659",
+    "savedAt": "2026-04-23T16:35:41.889Z"
+  },
+  {
+    "clientName": "iman",
+    "service": "Executive Cut",
+    "date": "2026-04-24",
+    "time": "10:00",
+    "phone": "9085755659",
+    "savedAt": "2026-04-23T16:37:10.024Z"
+  },
+  {
+    "clientName": "iman",
+    "service": "Executive Cut",
+    "date": "2026-04-24",
+    "time": "09:00",
+    "phone": "6003646240",
+    "savedAt": "2026-04-23T16:39:18.347Z"
+  },
+  {
+    "clientName": "iman",
+    "service": "The Royal Shave",
+    "date": "2026-04-24",
+    "time": "10:00",
+    "phone": "9085755659",
+    "savedAt": "2026-04-23T16:48:51.096Z"
+  },
+  {
+    "clientName": "iman",
+    "service": "The Royal Shave",
+    "date": "2026-04-24",
+    "time": "14:00",
+    "phone": "9085755659",
+    "savedAt": "2026-04-24T11:01:51.160Z"
+  },
+  {
+    "clientName": "iman",
+    "service": "The Royal Shave",
+    "date": "2026-04-25",
+    "time": "14:00",
+    "phone": "9085755659",
+    "savedAt": "2026-04-24T11:04:11.880Z"
+  }
+]
